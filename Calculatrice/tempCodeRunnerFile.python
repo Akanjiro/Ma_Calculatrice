@@ -1,0 +1,30 @@
+operateur = input("Entrez un opérateur ")
+n1 = int(input("Entrez le premier nombre "))
+n2 = int(input("Entrez le second "))
+
+def Additiion(nombre1, nombre2) :
+    Somme = nombre1 + nombre2
+    print(nombre1, "+", nombre2, "=", Somme)
+
+def Soustraction(nombre1, nombre2) :
+    Difference = nombre1 - nombre2
+    print(nombre1, "-", nombre2, "=", Difference)
+
+def Division(nombre1, nombre2) :
+    Resultat = nombre1 / nombre2
+    print(nombre1, "/", nombre2, "=", Resultat)
+
+def Multiplication(nombre1, nombre2) :
+    Produit = nombre1 * nombre2
+    print(nombre1, "*", nombre2, "=", Produit)
+
+if operateur == "+" :
+    Additiion(n1,n2)
+elif operateur == "-" :
+    Soustraction(n1, n2)
+elif operateur == "/" :
+    Division(n1,n2)
+elif operateur == "*" :
+    Multiplication(n1,n2)
+
+    
